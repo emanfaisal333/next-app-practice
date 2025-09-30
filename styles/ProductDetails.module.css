@@ -1,0 +1,196 @@
+.productPage {
+  display: flex;
+  flex-direction: column;
+  font-family: 'Inter', sans-serif;
+  background-color: #f8f8f8;
+  min-height: 100vh;
+  color: #333;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* Back to selection row above content */
+.backRow {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 2rem 2rem 0 2rem;
+}
+
+.backLink {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #888;
+  text-decoration: none;
+}
+
+.backLink:hover {
+  text-decoration: underline;
+}
+
+/* Main content layout */
+.mainContent {
+  display: flex;
+  flex-direction: column;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 1rem 2rem 2rem 2rem;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .mainContent {
+    flex-direction: row;
+    align-items: flex-start; /* image + title start at same height */
+  }
+}
+
+.imageSection {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 1rem;
+}
+
+.productImage {
+  width: 100%;
+  max-width: 450px;
+  max-height: 480px;
+  /* height: auto; */
+  display: block;
+  border-radius: 10px;
+  object-fit: contain;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.detailsSection {
+  flex: 1;
+  padding: 1rem;
+}
+
+/* Top row with title + heart */
+.topRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.productTitle {
+  font-size: 2rem;
+  font-weight: 300;
+  margin-bottom: 0.5rem;
+}
+
+.productPrice {
+  font-size: 1.25rem;
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+}
+
+.productDescription {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+
+.buyButton {
+  background-color: #fefefe;
+  color: #7a6e68;
+  width: 100%;
+  border: 1px solid;
+  border-color: #7a6e68;
+  padding: 0.75rem 2rem;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  /* border: none; */
+  cursor: pointer; 
+  /* border-radius: 5px; */
+  transition: background-color 0.3s;
+  margin-bottom: 2rem;
+  display: inline-block;
+}
+
+.buyButton:hover {
+  background-color: #7a6e68;
+  color: #ddd;
+}
+.addedButton {
+  background-color: #7a6e68;
+  color: #fff;
+  width: 100%;
+  padding: 0.75rem 2rem;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer; 
+  /* border-radius: 5px; */
+  transition: background-color 0.3s;
+  margin-bottom: 2rem;
+  display: inline-block;
+}
+
+.addedButton:hover {
+  background-color: #313131;
+}
+
+/* Add this to your CSS file */
+.buyButton:disabled,
+.addedButton:disabled {
+  background-color: #ccc; /* gray background */
+  color: #666;            /* dim text */
+  border-color: #999;     /* dim border */
+  cursor: not-allowed;    /* show disabled cursor */
+  pointer-events: none;   /* prevent clicks */
+}
+
+
+/* Accordion */
+.accordionItem {
+  border-bottom: 1px solid #ddd;
+}
+
+.accordionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.icon {
+  font-size: 1.25rem;
+  transition: transform 0.3s;
+}
+
+.rotated {
+  transform: rotate(180deg);
+}
+
+.accordionContent {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out, padding 0.3s;
+}
+
+.open {
+  max-height: 500px;
+  padding-bottom: 1rem;
+}
+
+/* Heart Icon */
+.heartIcon {
+  font-size: 1.5rem;
+  color: #888;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.heartIcon:hover {
+  color: #e00;
+}

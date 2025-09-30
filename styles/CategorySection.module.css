@@ -1,0 +1,88 @@
+.container {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: #fff;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 0.5rem;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.subtitle {
+  font-size: 1rem;
+  font-style: italic;
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 2rem;
+  justify-items: center;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.image {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 6px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.image:hover {
+  transform: scale(1.05);
+}
+
+.label {
+  margin-top: 0.75rem;
+  font-size: 1rem;
+  color: #333;
+  font-weight: 500;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 1.5rem;
+  }
+
+  .subtitle {
+    font-size: 0.9rem;
+  }
+
+  .grid {
+    gap: 1.5rem;
+  }
+
+  .image {
+    max-width: 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .image {
+    max-width: 120px;
+  }
+
+  .label {
+    font-size: 0.9rem;
+  }
+}

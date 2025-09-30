@@ -1,0 +1,240 @@
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  border-bottom: 1px solid #ddd;
+  font-family: "Times New Roman", serif;
+  top: 0;
+  background-color: #ffffff;
+  position: fixed;   
+  z-index: 1000;  
+  width: 100%;    
+}
+
+.navbarLeft {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navbarLeft a {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: #5a5a5a;
+  transition: color 0.2s;
+}
+
+.navbarLeft a:hover {
+  color: #000;
+}
+
+.navbarLogo {
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+}
+
+
+.navbarRight {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #ccc;
+  padding: 2px 5px;
+}
+
+.searchBox input {
+  border: none;
+  outline: none;
+  font-size: 14px;
+  padding: 5px;
+}
+
+.icon {
+  color: #7a6e68;
+  font-size: 22px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.icon:hover {
+  color: #333;
+}
+
+.cartWrapper {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.cartBadge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background-color: #333; 
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: bold;
+  border-radius: 70%;
+  padding: 7px 6px;
+  min-width: 4px;
+  height: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logoutBtn {
+  /* background-color: #7a6e68; */
+  background-color: #ffffff;
+  color: #030303;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 30px;
+  border-color: #7a6e68;
+  /* border: 1px; */
+  /* border-radius: 3px; */
+  cursor: pointer;
+  font-family: 'Times New Roman', Times, serif;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.logoutBtn:hover {
+  background-color: #7a6e68;
+  color: #ffffff;
+  border-color: #7a6e68;
+  transform: scale(1.05);
+}
+
+.logoutBtn:active {
+  transform: scale(0.95);
+}
+
+.logoutBtn:disabled {
+  background-color: #ccc; /* gray background */
+  color: #666; /* darker text */
+  cursor: not-allowed;
+  transform: none; /* remove hover/active effects */
+}
+
+.logoutBtn:disabled:hover {
+  background-color: #ccc; /* no change on hover */
+  transform: none;
+}
+
+
+
+
+@media (max-width: 768px) {
+  .cartBadge {
+    font-size: 0.6rem;
+    min-width: 15px;
+    height: 15px;
+    top: -4px;
+    right: -4px;
+  }
+}
+
+
+
+.hamburger {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.drawer {
+  position: fixed;
+  top: 0;
+  left: -100%;
+  width: 250px;
+  height: 100%;
+  background: #fff;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.2);
+  transition: left 0.3s ease;
+  z-index: 2000;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(-100%);
+}
+
+.drawer.open {
+  left: 0;
+  transform: translateX(0);
+}
+
+.drawerHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.drawerLogo {
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
+
+.closeIcon {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.drawerLinks {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+  gap: 15px;
+}
+
+.drawerLinks a {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+}
+
+.drawerActions {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.drawerActions button {
+  background: #7a6e68;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-family: 'Times New Roman', serif;
+}
+
+.drawerActions button:hover {
+  background: #333;
+}
+
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .navbarLeft,
+  .navbarRight {
+    display: none;
+  }
+
+  .navbarLogo {
+    margin: 0 auto;
+  }
+}
+

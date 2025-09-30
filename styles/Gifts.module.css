@@ -1,0 +1,102 @@
+.giftSection {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 80px;
+  background-color: #faf7f5;
+  font-family: 'Times New Roman', Times, serif;
+  gap: 40px; /* space between text and image */
+}
+
+.textContainer {
+  flex: 1;
+  padding-right: 40px;
+}
+
+.textContainer h2 {
+  font-size: 2rem; /* ~32px */
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.textContainer p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 20px;
+  font-family: 'Courier New', Courier, monospace;
+  text-align: justify;
+}
+
+.shopButton {
+  padding: 10px 20px;
+  background: transparent;
+  border: 1px solid #000;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.shopButton:hover {
+  background: black;
+  color: white;
+}
+
+.imageContainer {
+  flex: 1;
+}
+
+.img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 768px) {
+  .giftSection {
+    flex-direction: column; /* stack vertically */
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .textContainer {
+    padding-right: 0;
+  }
+
+  .textContainer h2 {
+    font-size: 1.6rem; /* ~25px */
+  }
+
+  .textContainer p {
+    font-size: 0.95rem;
+    text-align: justify;
+  }
+
+  .shopButton {
+    font-size: 0.9rem;
+    padding: 8px 16px;
+  }
+
+  .imageContainer {
+    margin-top: 20px;
+  }
+}
+
+/* 📱 Small devices (phones < 480px) */
+@media (max-width: 480px) {
+  .giftSection {
+    padding: 30px 15px;
+    gap: 20px;
+  }
+
+  .textContainer h2 {
+    font-size: 1.4rem; /* ~22px */
+  }
+
+  .textContainer p {
+    font-size: 0.85rem;
+    line-height: 1.4;
+    text-align: justify;
+  }
+}
